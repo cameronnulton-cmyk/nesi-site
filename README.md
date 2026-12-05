@@ -11,6 +11,7 @@ edit a file, commit to `main`, and the site updates in a minute or two.
 |---|---|
 | `index.html` | Home page: hero, services, who it's for, ways to work, how it works, about, consultation form |
 | `products.html` | Products page (placeholder "coming soon") |
+| `privacy.html`, `terms.html` | Privacy Notice and Terms of Use (text from agreement document 15); linked from the footer of every page |
 | `style.css` | All styling and both color themes, shared by both pages |
 | `logo-compact-dark.svg` | Header logo (light-on-dark; works on both themes) |
 | `logo-full-light.svg`, `logo-full-dark.svg` | Large logo in the hero; swaps automatically for dark mode |

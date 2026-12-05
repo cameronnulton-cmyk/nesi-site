@@ -97,3 +97,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .hero .mark{display:block;width:400px;max-width:42%}
 .hero .mark img{display:block;width:100%;height:auto}
 @media(max-width:800px){.hero .mark{display:none}}
+
+/* --- Legal pages (privacy.html, terms.html) ------------------------------- */
+.legal{max-width:760px}
+.legal ol{padding-left:1.3em;margin:0 0 24px}
+.legal li{margin:0 0 14px;line-height:1.55}
